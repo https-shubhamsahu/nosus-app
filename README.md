@@ -23,7 +23,7 @@ apksigner verify --print-certs app-release.apk
 
 | | |
 |---|---|
-| v1.1.11 APK SHA-256 | `6de873b17c49c046b9c505895521d530d4a1e66de0bd6a2d06135623af9d15ca` |
+| v1.1.15 APK SHA-256 | `ee73e09b1d2954c243e8eaad66522ebda617d6c1104a5e7ea1d0381e7aff11e8` |
 | Signing certificate SHA-256 | `9b4ca036eae243470ec4ff7d6105c2ab73d568360c7d297c679ea9303656f1af` |
 
 The APK hash changes every release (each release page lists it next to the file). The certificate never changes. If it doesn't match, don't install.
